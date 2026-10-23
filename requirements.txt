@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+scipy==1.16.3
+gensim==4.4.0
+requests
+torch
+torchvision
+Pillow
+tqdm
